@@ -12,5 +12,8 @@ Abin and Rei: CRC cards
 Backlog part: Shiguo and Yuting 
 
 ***
+Wednesday (October 13th, 2021) After Lab
 
+All 6 members present. Took a look at each other's work and suggested some minor improvements as needed. Merged all the work into the main branch and then emailed the assigned TA a link to our github repo. Some minor changes were though made afterwards on Thursday.
 
+***
