@@ -1,4 +1,3 @@
-# Halfway Checkpoint
 ## Project Part 3
 ### 1. Addressing feedback
 > * Update tracked, numbered and organized  
