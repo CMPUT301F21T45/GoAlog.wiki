@@ -8,6 +8,8 @@ with story point.
 [Issue](https://github.com/CMPUT301F21T45/GoAlog/issues) or click [here](https://github.com/CMPUT301F21T45/GoAlog/wiki/Halfway-Checkpoint) see more details
 > * Update 
 [Product Backlog](https://github.com/CMPUT301F21T45/GoAlog/blob/main/doc/Product_Backlog.pdf)
+> * Update 
+[UML](https://github.com/CMPUT301F21T45/GoAlog/wiki/UML_version3)
 Doc or click [here](https://github.com/CMPUT301F21T45/GoAlog/projects/1) see more details
 ### 2. Code Base of Prototype: click [here](https://github.com/CMPUT301F21T45/GoAlog)
 ### 3. Code Documentation: click [here](https://github.com/CMPUT301F21T45/GoAlog)
