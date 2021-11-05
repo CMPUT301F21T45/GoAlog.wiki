@@ -18,3 +18,4 @@ Doc or click [here](https://github.com/CMPUT301F21T45/GoAlog/projects/1) see mor
 ### 8. Sprint Planning and Reviews: 
 > * Meeting details click [here](https://github.com/CMPUT301F21T45/GoAlog/wiki/Meeting-Minutes)
 > * Track user story click [here](https://github.com/CMPUT301F21T45/GoAlog/wiki/Track-User-story)
+> * Backlog shows who responsible for which task click [here](https://github.com/CMPUT301F21T45/GoAlog/projects/1)
