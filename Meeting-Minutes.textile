@@ -1,3 +1,11 @@
+                      Sprint Meetings Report
+***
+
+
+Our team will have a Sprint Meeting atleast once every week after our Scheduled Lab Class on Wednesdays. We will also have additional meetings in the week if required, either in person or online through Discord. Tasks will be divided among the team members each week, and each member is required to report on their progress the next week during the mandatory Sprint Meeting. We will be following the Agile Methodology and focus on creating rough draft versions of the app as soon as possible, and then focus on implementing more features and debugs in the following iterations. That way we are better able to ask our client for his input and thoughts, and use them to make the app more to our client's needs and liking. 
+
+
+
 **Wednesday (October 6th, 2021) After Lab**
 
 ***
@@ -76,7 +84,7 @@ Once the improvements were implemented, we merged our respective branches with t
 Wednesday, October 27th (After Lab)
 
 ***
-Tasks in Group A and Group B has been completed. Now we are going to start tacking the tasks in group C. After a brief discussion, we decided to assign the tasks in the following ways:
+All 6 members present. Tasks in Group A and Group B has been completed. Now we are going to start tacking the tasks in group C. After a brief discussion, we decided to assign the tasks in the following ways:
 
 
 Rei: Swipe delete/edit in habit event list view
@@ -106,6 +114,18 @@ Shiguo: Edit haibit event
 
 ***
 
+Wednesday, November 3rd (After Lab)
+
+***
+All 6 members present. Reported on our individual progress. Everyone has pushed their indivual works to their individual branches in Github with the plan to merge them together with the main after further integration tests and debuggings. Progress seems to be great apart from a few hurdles, such as Hameem struggling with implement photo stuff for Habit Class. Louie sent him a link that might help Hameem with that issue. Also Yuting offered to take a look and see if she can figure out the photograph staff. Also the team decided to use a default User ID for now for testing purposes since we haven't started on the User Class yet. Shiguo and Abin suggested that we go back and implement habit ID to the habit class so that we can uniquely identify each habit. And use habit id and user ID as keys for eventID. 
+After further brief discussion, everyone agreed that the suggested improvements were solid and should be implemented. Also 5 members of the team (everyone apart from Hameem) decided to meet-up on Thursday noon on campus and to merge the branches with the main, and carry out few additional tests. Hameem informed the team that he might not be able to make it since he has a long shift at work on that day.
+
+***
+Friday, November 5th
+
+***
+
+No official meeting is being held, but almost everything has been pushed to the main branch in the github. And the team is keeping in touch with each other regarding last minute stuff just to make sure we are not missing anything. 
        
       
 
