@@ -67,6 +67,7 @@ Abin: Create listview and custom list
 
 Shiguo: Add/edit habit in habit list view
         update/add habit to firebase
+        input constrian for title and reason
         First version view habit list UI
 
 ***
