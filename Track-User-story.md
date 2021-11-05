@@ -2,8 +2,8 @@
 ### US 01.01.01 
 As a doer, I want to add a habit, giving it a brief title, reason, date to start, and whether it is public or private.
 > * Fully done
-> * Click add button to input information and 
-> * Update to firebase successfully
+> * Click add button to input information and update to firebase successfully
+
 ### US 01.02.01
 As a doer, I want a habit to have a plan for what days of the week it should regularly occur.
 > * Fully done
@@ -11,23 +11,32 @@ As a doer, I want a habit to have a plan for what days of the week it should reg
 
 ### US 01.03.01
 As a doer, I want to view a given habit and its details.
+> * Fully done
 
 ### US 01.04.01
 As a doer, I want to edit the details of a habit of mine.
+> * Fully done
+> * Swipe to edit and update to firebase successfully
 
-### US 01.05.01 [updated]
+### US 01.05.01 
 As a doer, I want to delete a habit of mine, and any corresponding habit events.
+> * Fully done
+> * Swipe to delete and update to firebase successfully
 
 ### US 01.06.01
 As a doer, I want a habit title to be up to 20 characters and habit reason to be up to 30 characters.
+> * Fully done
 
 ### US 01.07.01
 As a doer, I want to see what habits I need to do today.
+> * Fully done
+> * Retrieve from firebase successfully
 
 ### US 01.08.01
 As a doer, I want to see a list of all my habits.
+> * Fully done
 
-### US 01.08.02 [new]
+### US 01.08.02
 As a doer, I want to manually reorder habits on my list of habits.
 
 ### US 01.09.01
@@ -37,6 +46,7 @@ As a doer, I want for each habit on the list, a visual indicator to show how clo
 
 ### US 02.01.01
 As a doer, I want to denote a habit event when I have done a habit as planned.
+> * Fully done
 
 ### US 02.02.01
 As a doer, I want a habit event to have an optional comment of up to 20 characters.
