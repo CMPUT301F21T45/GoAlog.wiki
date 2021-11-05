@@ -42,7 +42,7 @@ Abin: Create listview and custom list
 
 Shiguo: Add/edit habit in habit list view
         update/add habit to firebase
-
+        First version view habit list UI
 
 ***
 
@@ -76,7 +76,38 @@ Once the improvements were implemented, we merged our respective branches with t
 Wednesday, October 27th (After Lab)
 
 ***
+Tasks in Group A and Group B has been completed. Now we are going to start tacking the tasks in group C. After a brief discussion, we decided to assign the tasks in the following ways:
 
+
+Rei: Swipe delete/edit in habit event list view
+     UI improvement for habit/habit event list pages and detail pages
+
+Abin: Create HabitEventlistview and HabitEvent custom list
+      Android test cases
+
+Louie: Progress Indicator Mock Up
+       UML class associations
+       UI-StoryBoard Version 3
+       Login/SignUp_Page
+
+Hameem: HabitEvent class/object
+        UML for Habit and HabitEvent
+
+Yuting: AddHabitEventActivity(When finished a habit , add corresponding habit event, also update  to the 
+        firebase)
+        View with HabitEvent detail
+        Product Backlog update
+        Addressing feedback arrangement
+        Add Photograph, Using camera(also update to firebase)
+
+Shiguo: Edit haibit event
+        View habit/habit event details
+
+
+***
+
+       
+      
 
 
 
