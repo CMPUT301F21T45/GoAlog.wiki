@@ -41,5 +41,17 @@ Yuting: User page with today’s habit list (activity&xml)
 
 Abin: Create listview and custom list
 
+Shiguo: Add/edit habit in habit list view
+        update/add habit to firebase
+
+
+***
+
+Wednesday, October 20th (After lab)
+
+
+
+      
+
 
 
