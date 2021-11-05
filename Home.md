@@ -18,6 +18,6 @@ Doc or click [here](https://github.com/CMPUT301F21T45/GoAlog/projects/1) see mor
 ### 6. Product Backlog: click [here](https://github.com/CMPUT301F21T45/GoAlog/blob/main/doc/Product_Backlog.pdf) or [see more details](https://github.com/CMPUT301F21T45/GoAlog/projects/1)
 ### 7. User Interface Mockup and Storyboard: click [here](https://github.com/CMPUT301F21T45/GoAlog/wiki/UI-storyboard)
 ### 8. Sprint Planning and Reviews: 
-> * Meeting details click [here](https://github.com/CMPUT301F21T45/GoAlog/wiki/Meeting-Minutes)
-> * Track user story click [here](https://github.com/CMPUT301F21T45/GoAlog/wiki/Track-User-story)
-> * Backlog shows who responsible for which task click [here](https://github.com/CMPUT301F21T45/GoAlog/projects/1)
+> * Meeting details: click [here](https://github.com/CMPUT301F21T45/GoAlog/wiki/Meeting-Minutes)
+> * Track user story: click [here](https://github.com/CMPUT301F21T45/GoAlog/wiki/Track-User-story)
+> * Backlog shows who responsible for which task: click [here](https://github.com/CMPUT301F21T45/GoAlog/projects/1)
