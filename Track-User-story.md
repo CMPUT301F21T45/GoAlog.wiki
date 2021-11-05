@@ -80,19 +80,19 @@ As a doer, I want to be uniquely identifiable in the system.
 
 Habit Following and Sharing
 
-### US 05.01.01 [updated]
+### US 05.01.01 
 As a doer, I want to ask another doer to follow all their public habits.
 
-### US 05.02.01 [updated]
+### US 05.02.01 
 As a doer, I want to grant or deny another doer permission to follow all my public habits.
 
-### US 05.03.01 [updated]
+### US 05.03.01 
 As a doer, I want to view the public habits and visual indicators of the other doers I am granted to follow.
 
 ## Geolocation and Maps
 
-### US 06.01.01 [updated]
+### US 06.01.01 
 As a doer, I want a habit event to have an optional location to record where it happened.
 
-### US 06.01.02 [new]
+### US 06.01.02 
 As a doer, I want the location for a habit event to be specified using a map within the app, with the current phone position as the default location.
