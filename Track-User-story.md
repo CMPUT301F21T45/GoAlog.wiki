@@ -50,21 +50,28 @@ As a doer, I want to denote a habit event when I have done a habit as planned.
 
 ### US 02.02.01
 As a doer, I want a habit event to have an optional comment of up to 20 characters.
+> * Fully done
+> * Click Done button to input information and update to firebase successfully
 
 ### US 02.03.01
 As a doer, I want a habit event to have an optional photograph to record what happened.
 
-### US 02.03.02 [new]
+### US 02.03.02 
 As a doer, I want the photograph for a habit event to be taken with the camera within the app.
 
 ### US 02.04.01
 As a doer, I want to view a given habit event and all its available details.
+> * Fully done
 
 ### US 02.05.01
 As a doer, I want to edit the details of a habit event of mine.
+> * Fully done
+> * Update to firebase successfully
 
 ### US 02.06.01
 As a doer, I want to delete a habit event of mine.
+> * Fully done
+> * Update to firebase successfully
 
 ## Profile
 
