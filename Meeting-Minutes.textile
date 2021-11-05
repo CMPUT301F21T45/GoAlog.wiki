@@ -26,8 +26,6 @@ Group C:  HabitEvent, HabitEventList, HabitEventActivity, HabitEventListActivity
 
 Since the tasks in group C were quite a bit more than the tasks in the other 2 groups, and since habitEvent is related to habit, i.e habitEvent can't exist without a habit, the team decided to deal with Group A and Group B for the first week. The target was to have a decent draft of the tasks in those 2 groups by next Friday. Among the team, the tasks were divided in the following ways:
 
-Shiguo: Create HabitList
-
 Hameem: Create the Habit object/class
         Update Sprint Session Reports in wiki (under Meeting Minutes)
 
@@ -35,6 +33,7 @@ Louie: Add/EditHabitActivity & xml
        Firebase setup (& add habit to database)
 
 Rei: Swipe delete/edit in habit list view
+     Add javadoc documentation to project
 
 Yuting: User page with today’s habit list (activity&xml)
         Retrieve data from firebase in habit list view
@@ -48,6 +47,36 @@ Shiguo: Add/edit habit in habit list view
 ***
 
 Wednesday, October 20th (After lab)
+
+All of us had midterms that week, so we didn't get much work done by then. Informed our TA about our lack of progress, and he assured us that almost no team has had done much work at that point. We decided to schedule a time together in-person to work together that week. We settled on 6pm of Friday, October 22nd. We also asked discussed with our TA about the different possible ways we had thought about to generate unique User ID, without having to write a comparing if-else statement to check if the userID generated already exists in the database. Since that can make the app really slow if it has to parse through a large data-set. 
+
+
+***
+
+Friday, October 22nd (6pm at Central Academic Building)
+
+***
+
+All 6 members present and on time. We each worked on our assigned tasks and helped each other out as needed. After our first drafts, we pushed our codes to our individual branches. We agreed to do review each other's codes over the weekend. And then meetup on Monday to suggest any improvements
+
+
+***
+
+Monday, October 25th (3pm at Central Academic Building)
+
+***
+All 6 members present and on time. Improvements were suggested as previously agreed:
+Louie suggested converting startDate in Habit class to String in Date format to make it easier to modify when needed.
+Hameem suggested using HashMaps instead of ArrayList since ArrayList in Java can only store one type of variable.
+Abin suggested implementing String length constraints within the xml instead of in the Habit class
+Once the improvements were implemented, we merged our respective branches with the main branch, creating the first working draft of our App. The app is still in the embryonic stage though and needs a lot more work, and testing, and debugging.
+
+***
+
+Wednesday, October 27th (After Lab)
+
+***
+
 
 
 
