@@ -13,6 +13,6 @@ Doc or click [here](https://github.com/CMPUT301F21T45/GoAlog/projects/1) see mor
 ### 3. Code Documentation: 
 ### 4. Test Cases: click [here](https://github.com/CMPUT301F21T45/GoAlog/tree/main/app/src/androidTest/java/com/example/goalog)
 ### 5. Object-Oriented Design:
-### 6. Product Backlog: click [here](https://github.com/CMPUT301F21T45/GoAlog/blob/main/doc/Product_Backlog.pdf) or click [here](https://github.com/CMPUT301F21T45/GoAlog/projects/1) see more details
+### 6. Product Backlog: click [here](https://github.com/CMPUT301F21T45/GoAlog/blob/main/doc/Product_Backlog.pdf) or [here](https://github.com/CMPUT301F21T45/GoAlog/projects/1) see more details
 ### 7. User Interface Mockup and Storyboard: click [here] 
 ### 8. Sprint Planning and Reviews: click [here](https://github.com/CMPUT301F21T45/GoAlog/wiki/Meeting-Minutes)
