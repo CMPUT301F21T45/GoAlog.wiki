@@ -5,7 +5,7 @@
 [Issues](https://github.com/CMPUT301F21T45/GoAlog/issues)
 with story point.
 > * Update Halfway Checkpoint on each 
-[Issue](https://github.com/CMPUT301F21T45/GoAlog/issues) or click [here](https://github.com/CMPUT301F21T45/GoAlog/wiki/Halfwa-Checkpoint) see more details
+[Issue](https://github.com/CMPUT301F21T45/GoAlog/issues) or click [here](https://github.com/CMPUT301F21T45/GoAlog/wiki/Halfway-Checkpoint) see more details
 > * Update 
 [Product Backlog](https://github.com/CMPUT301F21T45/GoAlog/blob/main/doc/Product_Backlog.pdf)
 Doc or click [here](https://github.com/CMPUT301F21T45/GoAlog/projects/1) see more details
