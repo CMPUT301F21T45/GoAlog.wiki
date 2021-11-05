@@ -11,6 +11,8 @@ with story point.
 Doc or click [here](https://github.com/CMPUT301F21T45/GoAlog/projects/1) see more details
 > * Update 
 [UML](https://github.com/CMPUT301F21T45/GoAlog/wiki/UML_version3)
+> * Update 
+[UI storyboard](https://github.com/CMPUT301F21T45/GoAlog/wiki/UI-storyboard)
 ### 2. Code Base of Prototype: click [here](https://github.com/CMPUT301F21T45/GoAlog)
 ### 3. Code Documentation: click [here](https://github.com/CMPUT301F21T45/GoAlog)
 ### 4. Test Cases: click [here](https://github.com/CMPUT301F21T45/GoAlog/tree/main/app/src/androidTest/java/com/example/goalog)
