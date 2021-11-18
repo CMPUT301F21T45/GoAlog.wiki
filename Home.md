@@ -23,4 +23,4 @@ Doc or click [here](https://github.com/CMPUT301F21T45/GoAlog/projects/1) see mor
 > * Meeting details: click [here](https://github.com/CMPUT301F21T45/GoAlog/wiki/Meeting-Minutes)
 > * Track user story: click [here](https://github.com/CMPUT301F21T45/GoAlog/wiki/Track-User-story)
 > * Backlog shows who responsible for which task: click [here](https://github.com/CMPUT301F21T45/GoAlog/projects/1)
-> * Firebase link: https://console.firebase.google.com/u/0/project/goalog-cmput301t45/firestore/data/~2Fuser003~2F6f2a05c592124dc58032ea9fc67edd72
+> * Firebase link: click [here](https://console.firebase.google.com/u/0/project/goalog-cmput301t45/firestore/data/~2Fuser003~2F6f2a05c592124dc58032ea9fc67edd72)
