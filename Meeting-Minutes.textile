@@ -1,28 +1,19 @@
-                      *Sprint Meetings Report*
+ *Sprint Meetings Report*
 
 ***
 
-
-Our team will have a Sprint Meeting atleast once every week after our Scheduled Lab Class on Wednesdays. We will also have additional meetings in the week if required, either in person or online through Discord. Tasks will be divided among the team members each week, and each member is required to report on their progress the next week during the mandatory Sprint Meeting. We will be following the Agile Methodology and focus on creating rough draft versions of the app as soon as possible, and then focus on implementing more features and debugs in the following iterations. That way we are better able to ask our client for his input and thoughts, and use them to make the app more to our client's needs and liking. 
-
-***
-
-
-
-
-**Wednesday (October 6th, 2021) After Lab**
+Our team will have a Sprint Meeting at least once every week after our Scheduled Lab Class on Wednesdays. We will also have additional meetings in the week if required, either in person or online through Discord. Tasks will be divided among the team members each week, and each member is required to report on their progress the next week during the mandatory Sprint Meeting. We will be following the Agile Methodology and focus on creating rough draft versions of the app as soon as possible, and then focus on implementing more features and debugs in the following iterations. That way we are better able to ask our client for his input and thoughts, and use them to make the app more to our client's needs and liking. 
 
 ***
 
+*Wednesday (October 6th, 2021) After Lab*
 
+***
 
 All 6 members present. Discussed how to potentially divide the tasks within the group Decided on going through the project description and lecture notes for Backlog more thoroughly and meet up again on Saturday, October 9th at 5pm through Discord to finalize the task breakdown
 
 ***
-
-
 *Saturday (October 9th, 2021) 5pm*
-
 ***
 
 All 6 members present, meeting held through Discord. Decided to break down the team of 6 into sub groups of 2. Each sub group will handle one specific tasks in Project Part-2. The following is the breakdown of the task Distribution:
@@ -31,18 +22,18 @@ Abin and Rei: CRC cards
 Shiguo and Yuting: Backlog part 
 
 ***
+
 *Wednesday (October 13th, 2021)*
 
 ***
 
-
 All 6 members present. Took a look at each other's work and suggested some minor improvements as needed. Merged all the work into the main branch and then emailed the assigned TA a link to our github repo. Some minor changes were though made afterwards on Thursday.
 
 ***
+
 *Saturday (October 16th, 2021) 5pm*
 
 ***
-
 
 All 6 members present. Meeting held online through Discord. Used the product backlog to divide the task into three separate groups:
 Group A:  Habit and HabitList
@@ -76,9 +67,7 @@ Shiguo: Add/edit habit in habit list view
 
 ***
 
-
 All of us had midterms that week, so we didn't get much work done by then. Informed our TA about our lack of progress, and he assured us that almost no team has had done much work at that point. We decided to schedule a time together in-person to work together that week. We settled on 6pm of Friday, October 22nd. We also asked discussed with our TA about the different possible ways we had thought about to generate unique User ID, without having to write a comparing if-else statement to check if the userID generated already exists in the database. Since that can make the app really slow if it has to parse through a large data-set. 
-
 
 ***
 
@@ -88,12 +77,12 @@ All of us had midterms that week, so we didn't get much work done by then. Infor
 
 All 6 members present and on time. We each worked on our assigned tasks and helped each other out as needed. After our first drafts, we pushed our codes to our individual branches. We agreed to do review each other's codes over the weekend. And then meetup on Monday to suggest any improvements
 
-
 ***
 
 *Monday, October 25th (3pm at Central Academic Building)*
 
 ***
+
 All 6 members present and on time. Improvements were suggested as previously agreed:
 Louie suggested converting startDate in Habit class to String in Date format to make it easier to modify when needed.
 Hameem suggested using HashMaps instead of ArrayList since ArrayList in Java can only store one type of variable.
@@ -132,22 +121,83 @@ Yuting: AddHabitEventActivity(When finished a habit , add corresponding habit ev
 Shiguo: Edit haibit event
         View habit/habit event details
 
-
 ***
 
 *Wednesday, November 3rd (After Lab)*
 
 ***
+
 All 6 members present. Reported on our individual progress. Everyone has pushed their indivual works to their individual branches in Github with the plan to merge them together with the main after further integration tests and debuggings. Progress seems to be great apart from a few hurdles, such as Hameem struggling with implement photo stuff for Habit Class. Louie sent him a link that might help Hameem with that issue. Also Yuting offered to take a look and see if she can figure out the photograph staff. Also the team decided to use a default User ID for now for testing purposes since we haven't started on the User Class yet. Shiguo and Abin suggested that we go back and implement habit ID to the habit class so that we can uniquely identify each habit. And use habit id and user ID as keys for eventID. 
 After further brief discussion, everyone agreed that the suggested improvements were solid and should be implemented. Also 5 members of the team (everyone apart from Hameem) decided to meet-up on Thursday noon on campus and to merge the branches with the main, and carry out few additional tests. Hameem informed the team that he might not be able to make it since he has a long shift at work on that day.
 
 ***
+
+*Thursday, November 4th*
+
+***
+
+Shiguo, Binbing, Rei, Yuting and Jiajun meet at Cameron Library 2rd floor to work on the last task of the project at 1 pm. Hameem came and left to home to work on UML. At last, everyone contributes AS FOLLOW:
+
+Ruimin:
+Swipe delete/edit in habit list view
+Swipe delete/edit in habit event list view
+UI improvement for habit/habit event list pages and detail pages
+Add javadoc documentation to project
+
+Binbing
+Create listview and custom list
+Create HabitEventlistview and HabitEvent custom list
+Android test cases
+mapActivity/mapFragment
+
+Jxie1
+Add/EditHabitActivity & xml
+Firebase setup (& add habit to database)..
+Progress Indicator Mock Up
+UML
+UI-StoryBoard Version 3
+Login/SignUp_Page
+
+Hbhuiyan
+Habit Class
+HabitEvent
+UML for Habit and HabitEvent
+Sprint Session reports in wiki (under Meeting Minutes)
+
+Yhe7
+User page with today’s habit list (activity&xml)
+Retrieve data from firebase in habit list view
+AddHabitEventActivity(When finished a habit , add corresponding habit event, also update  to the firebase)
+View with HabitEvent detail
+Product Backlog update
+Wiki page organization
+Addressing feedback arrangement
+Add Photograph, Using camera(also update to firebase)
+
+shiguo
+Add/edit habit in habit list view
+Edit haibit event
+View habit/habit event details
+update/add habit to firebase
+
+***
+
 *Friday, November 5th*
 
 ***
 
 No official meeting is being held, but almost everything has been pushed to the main branch in the github. And the team is keeping in touch with each other regarding last minute stuff just to make sure we are not missing anything. 
        
+***
+
+*Wednesday, November 3rd (After Lab)*
+
+***
+
+Participant: Jiajun, Yuting, Rei, Binbing
+
+
+
       
 
 
