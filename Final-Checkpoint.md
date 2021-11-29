@@ -1,7 +1,7 @@
 ## Project Part 3
 ### 1. Addressing feedback: 
 * Addressing feedback from client TA: click [here](https://github.com/CMPUT301F21T45/GoAlog/wiki/Addressing-Feedback-from-Client-(TA))
-* Addressing feedback from Project part 3: click [here]
+* Addressing feedback from Project part 3: click [here](https://github.com/CMPUT301F21T45/GoAlog/wiki/Addressing-from-Project-part-3-feedback)
 ### 2. Code Base of Prototype: click [here](https://github.com/CMPUT301F21T45/GoAlog)
 ### 3. Code Documentation: click [here](https://github.com/CMPUT301F21T45/GoAlog)
 ### 4. Test Cases: click [here]()
