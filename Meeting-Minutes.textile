@@ -190,11 +190,150 @@ No official meeting is being held, but almost everything has been pushed to the 
        
 ***
 
-*Wednesday, November 3rd (After Lab)*
+*Wednesday, November 17th (After Lab)*
 
 ***
 
 Participant: Jiajun, Yuting, Rei, Binbing, Shiguo, Hameem
+We assigned tasks to each member AS FOLLOW:
+Jiajun and Shiguo: user identity
+Yuting: camera API
+Binbing and Hameem: Location API
+Rei: Reorder
+
+Later, Jiajun, Yuting, Rei, Binbing went to cameron to work on them part until 8pm. Jiajun finished Login page design and Yuting finished Camera choose from Gallery
+
+***
+
+*Friday, November 19th Afternoon*
+
+***
+
+Participant: Jiajun, Yuting, Rei, Binbing, Shiguo
+
+Members met at cameron 2rd floor and work together in the afternoon from 2pm to 5pm.
+
+Shiguo and Jiajun worked on User page, user page almost done. 
+Yuting worked on camera can access gallery and connect to firebase storage.
+Binbing worked on location API.
+Hameem said he was exhausted and did not meet with other members.
+Rei: work on reorder and reorder may conflict with swipe
+
+***
+
+*Sunday, November 21st Afternoon*
+
+***
+
+Participant: Jiajun, Yuting, Rei, Binbing, Shiguo
+
+Members met at Rutherford 2rd floor and work together in the afternoon from 2pm to 5pm.
+Hameem did not come and he planed to meet Binbing on Monday to work on location API.
+
+Shiguo and Jiajun: User page done and start to work on permission part.
+Yuting: work on using camera and how to store to gallery
+binbing: work on location API
+Rei: work on reorder and almost figure out combination of reordering and swiping part
+
+***
+
+*Monday, November 22rd Afternoon*
+
+***
+Participant: Binbing, Hameem
+
+Hameem choose to work on UniTest and Binbing work on location API part
+
+***
+
+*Tuesday, November 23rd Afternoon*
+
+***
+
+Participant: Jiajun, Yuting, Rei, Binbing, Shiguo
+
+Members met at Rutherford 2rd floor and work together in the afternoon from 2pm to 5pm.
+Hameem did not come
+
+Shiguo and Jiajun: Permission works fine
+Yuting: Finish Camera API from gallery access and take photo access
+binbing: work on location API
+Rei: reorder done
+
+***
+
+*Wednsday, November 24th Afternoon(After lab)*
+
+***
+
+Participant: Jiajun, Yuting, Rei, Binbing, Shiguo, Haemeem
+
+Everyone showed their work to TA yuning 
+Members asked questions about done button and how specific of Android Test and UniTest
+Binbing: ask question about Location API because permission denied
+After lab, Rei, Binbing, Shiguo, Jiajun work on their part of project
+ 
+***
+
+*Friday, November 26th Afternoon*
+
+***
+
+Participant: Jiajun, Yuting, Rei, Binbing, Shiguo
+
+Members met at Rutherford 2rd floor and work together in the afternoon from 2pm to 5pm.
+Hameem did not come
+
+Shiguo and Jiajun: Permission works
+Yuting: work on other Activity related to add photo and design AddHabitEvent Activity ui page
+binbing: work on location API
+Rei: start with visual indicator
+
+***
+
+*Saturday, November 27th Afternoon*
+
+***
+
+Participant: Jiajun, Yuting, Rei, Binbing, Shiguo
+
+Members met at SUB and work together in the afternoon from 5pm to 10pm.
+Hameem did not come
+
+Shiguo and Jiajun: Permission done  
+Jiajun: work on UI storyboard
+Yuting: Merge location API into AddHabitEvent activity and wrote location permission
+binbing: work on Android test
+Rei: visual indicator done 
+
+We merged our code together and trying to debug.
+
+***
+
+*Sunday, November 28th Afternoon*
+
+***
+
+Participant: Jiajun, Yuting, Rei, Binbing, Shiguo
+
+Everyone meet at discord and discussed about final documentation
+
+Jiajun: finish bug with permission part 
+Yuting: wrote user permission  denied of add photo and add location and Sprint Meetings Report
+binbing: work on Android test and UML 
+Hameem: UniTest almost done
+
+We merged our code together and trying to debug.
+
+
+
+
+
+
+
+
+
+
 
 
 
