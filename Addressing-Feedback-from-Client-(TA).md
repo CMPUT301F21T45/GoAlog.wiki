@@ -26,7 +26,3 @@ Addressing this feedback, we use Unit Test for each activity and Android tests f
 ### TA: No particular restrictions, just be reasonable.
 Addressing this feedback, we can be Done many times in one day. 
 
-
-[FeedBack from Half-way checkpoint](https://github.com/CMPUT301F21T45/GoAlog/wiki/Project-Part-3-Feedback)
-
-[Addressing Feedback from HalfWay checkpoint](https://github.com/CMPUT301F21T45/GoAlog/wiki/Addressing-the-Feedback-from-HalfWay-Checkpoint)
