@@ -14,4 +14,4 @@
 > * Meeting details: Update meeting details click [here](https://github.com/CMPUT301F21T45/GoAlog/wiki/Meeting-Minutes)
 > * Track user story: click [here](https://github.com/CMPUT301F21T45/GoAlog/wiki/Track-User-story)
 > * Backlog shows who responsible for which task: click [here](https://github.com/CMPUT301F21T45/GoAlog/projects/1)
-> * Some important specification shows in README click [here](https://github.com/CMPUT301F21T45/GoAlog/projects/1)
+> * Some important specification shows in [README.md](https://github.com/CMPUT301F21T45/GoAlog/blob/main/README.md)
