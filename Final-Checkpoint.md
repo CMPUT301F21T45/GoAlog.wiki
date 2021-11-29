@@ -1,5 +1,5 @@
 ## Project Part 3
-### 1. Addressing feedback
+### 1. Addressing feedback: https://github.com/CMPUT301F21T45/GoAlog/blob/main/doc/StoryBoard_GOALOG_Final_Ver.png
 ### 2. Code Base of Prototype: click [here]()
 ### 3. Code Documentation: click [here]()
 ### 4. Test Cases: click [here]()
