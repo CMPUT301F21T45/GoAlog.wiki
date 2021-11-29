@@ -325,6 +325,23 @@ Hameem: UniTest almost done
 
 We merged our code together and trying to debug.
 
+***
+
+*Monday, November 29th Afternoon*
+
+***
+
+Participant: Jiajun, Yuting, Rei, Binbing, Shiguo
+
+Jiajun: update comment and ui design 
+Shiguo: update comment and do some Android Test
+Yuting: Addressing feedback update and wiki page organization, permission denied code updated.
+Rei: Update Unit Test and rename unproper naming file
+Binbing: UML and Android Test
+Hameem: Unit Test first version and addressing feedback first version
+
+Members meet at cameron 2rd floor and finish the final documentation
+
 
 
 
