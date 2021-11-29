@@ -4,7 +4,7 @@
 ### 3. Code Documentation: click [here]()
 ### 4. Test Cases: click [here]()
 ### 5. Object-Oriented Design: click [here]()
-### 6. Product Backlog: click [here]()
+### 6. Product Backlog: click [here](https://github.com/CMPUT301F21T45/GoAlog/blob/main/doc/Product_Backlog%20Final.pdf)
 ### 7. User Interface Mockup and Storyboard: click [here]()
 ### 8. Sprint Planning and Reviews: 
 > * Meeting details: Update meeting details click [here](https://github.com/CMPUT301F21T45/GoAlog/wiki/Meeting-Minutes)
