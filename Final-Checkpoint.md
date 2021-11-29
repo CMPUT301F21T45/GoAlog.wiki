@@ -1,8 +1,5 @@
 ## Project Part 3
 ### 1. Addressing feedback: 
-         Finalize Storyboard:[Storyboard]
-         Finalize Product Backlog: [Backlog]
-
 ### 2. Code Base of Prototype: click [here]()
 ### 3. Code Documentation: click [here]()
 ### 4. Test Cases: click [here]()
