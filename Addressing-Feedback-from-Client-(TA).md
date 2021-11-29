@@ -1,0 +1,1 @@
+[Q&A with TA](https://docs.google.com/document/d/1HgKZAT7T54gK3DQmX0AcgKDA6L9LafKI7i3iehPcEMk/edit)
