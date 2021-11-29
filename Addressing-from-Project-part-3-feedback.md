@@ -10,6 +10,6 @@ with story point.
 [Product Backlog](https://github.com/CMPUT301F21T45/GoAlog/blob/main/doc/Product_Backlog.pdf)
 Doc or click [here](https://github.com/CMPUT301F21T45/GoAlog/projects/1) see more details
 * Update 
-[UML](https://github.com/CMPUT301F21T45/GoAlog/wiki/UML_version3)
+[UML](https://github.com/CMPUT301F21T45/GoAlog/wiki/UML-final-version)
 * Update 
 [UI storyboard](https://github.com/CMPUT301F21T45/GoAlog/wiki/UI-storyboard)
