@@ -1,9 +1,8 @@
 ## Project Part 3
 ### 1. Addressing feedback: 
-         * Finalize Storyboard:[Storyboard]
-         * Finalize Product Backlog: [Backlog](https://github.com/CMPUT301F21T45/GoAlog/blob/main/doc/Product_Backlog%20Final.pdf)
+         Finalize Storyboard:[Storyboard]
+         Finalize Product Backlog: [Backlog]
 
-(https://github.com/CMPUT301F21T45/GoAlog/blob/main/doc/StoryBoard_GOALOG_Final_Ver.png)
 ### 2. Code Base of Prototype: click [here]()
 ### 3. Code Documentation: click [here]()
 ### 4. Test Cases: click [here]()
