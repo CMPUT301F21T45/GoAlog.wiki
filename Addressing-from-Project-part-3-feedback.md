@@ -5,7 +5,7 @@
 [Issues](https://github.com/CMPUT301F21T45/GoAlog/issues)
 with story point.
 * Update 
-[Product Backlog](https://github.com/CMPUT301F21T45/GoAlog/blob/main/doc/Product_Backlog.pdf)
+[Product Backlog](https://github.com/CMPUT301F21T45/GoAlog/blob/main/doc/Product_Backlog%20Final.pdf)
 Doc or click [here](https://github.com/CMPUT301F21T45/GoAlog/projects/1) see more details
 * Update 
 [UML](https://github.com/CMPUT301F21T45/GoAlog/wiki/UML-final-version)
